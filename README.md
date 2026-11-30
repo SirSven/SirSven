@@ -1,6 +1,7 @@
 - Uriel Romero
 - 
-- Software Engineer 
+- Software Engineer
+- JavaScript - NodeJs - TypeScript - Kotlin 
 - 
 - MX
 
